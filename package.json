@@ -1,0 +1,14 @@
+{
+    "name": "lab5-server2",
+    "version": "1.0.0",
+    "description": "COMP 4537 Lab 5 backend (Aiven MySQL + Node http)",
+    "main": "server2.js",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node server2.js"
+    },
+    "dependencies": {
+        "dotenv": "^16.4.5",
+        "mysql2": "^3.11.0"
+    }
+}
